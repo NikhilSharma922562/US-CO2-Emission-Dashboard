@@ -86,7 +86,7 @@
                 "showTitle": true,
                 "showDescription": false,
                 "title": {
-                  "value": "Emission for Continental US",
+                  "value": "Emission of CO2 for Continental US",
                   "fields": []
                 }
               },
@@ -126,9 +126,9 @@
               "encodings": {
                 "text": {
                   "lines": [
-                    "<span style=\"text-align:center;display:block\"><span style=\"font-size: 26px;color: #FFAB00;\">United States Emission Breakdown</span></span>\n",
+                    "<span style=\"text-align:center;display:block\"><span style=\"font-size:26px;color:#FFAB00\">United States CO2 Emission Breakdown</span></span>\n",
                     "\n",
-                    "<span style=\"text-align:center;display:block\"><span style=\"font-size: 12px;color: #00A972;\">This data was collected by the EPA (Environmental Protection Agency) in 2023.</span></span>"
+                    "<span style=\"text-align:center;display:block\"><span style=\"font-size:12px;color:#00A972\">This data was collected by the EPA (Environmental Protection Agency) in 2023.</span></span>"
                   ],
                   "fields": []
                 }
